@@ -20,25 +20,25 @@ const TAZAS_PERSONALIZADAS = [
   },
   {
     name: "Mug Edición Mascotas",
-    tag: "Romántica",
+    tag: "Mascotas • Exclusiva",
     image: "images/taza-personalizada-3.jpg",
     description: "Diseñada para celebrar la vida de tus mascotas, diseño exclusivo.",
   },
   {
     name: "Mug Ceramica con Color",
-    tag: "Personalizable",
+    tag: "Color • Exclusiva",
     image: "images/taza-personalizada-4.jpg",
     description: "Agrega tu frase favorita o mensaje corto en acabado nítido y duradero.",
   },
   {
     name: "Mug Ceramica Rosa",
-    tag: "Exclusiva",
+    tag: "Rosa",
     image: "images/taza-personalizada-5.jpg",
     description: "Personalización completa con colores vivos y excelente acabado.",
   },
   {
     name: "Mug Termico con Tapa y Base de Silicona",
-    tag: "Exclusiva",
+    tag: "Silicona • Térmica",
     image: "images/taza-personalizada-6.jpg",
     description: "Perfecta para sorprender en cualquier ocasión especial, y conservar la temperatura.",
   },
@@ -148,7 +148,7 @@ const renderTazasGrid = () => {
   if (!grid) return;
 
   grid.innerHTML = TAZAS_PERSONALIZADAS.map((taza) => {
-    const msg = encodeURIComponent(`¡Hola Dsy ONLINE STORE! Me interesa la taza: ${taza.name}`);
+    const msg = encodeURIComponent(`¡Hola Dsy ONLINE STORE! Me interesa el mug: ${taza.name}`);
     const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
     const safeTitle = taza.name.replace(/'/g, "\\'");
 
