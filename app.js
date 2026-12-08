@@ -3,7 +3,7 @@
    ============================================================ */
 
 const WHATSAPP_NUMBER = "573232653744";
-const CONTACT_EMAIL = "contacto@dsyonlinestore.com";
+const CONTACT_EMAIL = "dsyregalos@gmail.com";
 
 const TAZAS_PERSONALIZADAS = [
   {
