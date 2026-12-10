@@ -41,24 +41,31 @@ const TAZAS_PERSONALIZADAS = [
 const TERMOS_PERSONALIZADOS = [
   {
     name: "¡Termo Edición Mascotas!",
-    tag: "Personalizado",
+    tag: "Termos • Mascotas",
     image: "images/termos/termo-personalizado-1.jpeg",
     description:
       "¡El detalle perfecto para quienes aman a sus peluditos! Termo personalizable con imagen, nombre o frase especial para tu mascota.",
   },
   {
     name: "Termo Sport",
-    tag: "Personalizado",
+    tag: "Termos • Deportivos",
     image: "images/termos/termo-personalizado-2.jpeg",
     description:
       "¡Personaliza cada momento con tu bebida favorita! Termo con diseño exclusivo y personalizado, elaborado en aluminio, ideal para conservar tus bebidas frías o calientes hasta por 4 horas. Detalle perfecto para regalar o acompañarte en cada momento del día.",
   },
   {
     name: "Termo Colegial",
-    tag: "Personalizado",
+    tag: "Termos • Escolar",
     image: "images/termos/termo-personalizado-3.jpeg",
     description:
       "La hidratación también va llena de diversión! Acompaña cada aventura escolar con un termo personalizado con su nombre y personaje favorito. Un diseño único y especial para llevar todos los días a clases.",
+  },
+  {
+    name: "Termo Bicolor",
+    tag: "Termos • Bicolor",
+    image: "images/termos/termo-personalizado-4.jpeg",
+    description:
+      "¡Dos colores, un estilo único! Dale un toque especial a cada sorbo con nuestro termo bicolor personalizado. Agrega tu nombre, una frase, logo o diseño favorito y crea un accesorio que refleje tu personalidad. Estilos y colores sujetos a disponibilidad.",
   },
 ];
 
