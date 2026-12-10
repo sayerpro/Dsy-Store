@@ -1,5 +1,5 @@
 /* ============================================================
-   Dsy ONLINE STORE — Lógica de contacto y apartado de tazas
+   Dsy ONLINE STORE — Lógica de contacto y catálogos de mugs y termos
    ============================================================ */
 
 const WHATSAPP_NUMBER = "573232653744";
@@ -9,38 +9,53 @@ const TAZAS_PERSONALIZADAS = [
   {
     name: "Mug Borde & Oreja Dorada (11 oz)",
     tag: "Cerámica • Oro",
-    image: "images/taza-colombia-oro.jpg",
+    image: "images/mugs/taza-colombia-oro.jpeg",
     description: "Cerámica de alta calidad con borde y asa dorada. Personalizable con escudo, nombre o frase.",
   },
   {
     name: "Mug Personalizada Magica",
     tag: "A medida",
-    image: "images/taza-personalizada-2.jpg",
+    image: "images/mugs/taza-personalizada-2.jpeg",
     description: "Ideal para regalos especiales, cumpleaños o detalles diarios con un toque oculto.",
   },
   {
     name: "Mug Edición Mascotas",
     tag: "Mascotas • Exclusiva",
-    image: "images/taza-personalizada-3.jpg",
+    image: "images/mugs/taza-personalizada-3.jpeg",
     description: "Diseñada para celebrar la vida de tus mascotas, diseño exclusivo.",
   },
   {
     name: "Mug Ceramica con Color",
     tag: "Color • Exclusiva",
-    image: "images/taza-personalizada-4.jpg",
+    image: "images/mugs/taza-personalizada-4.jpeg",
     description: "Agrega tu frase favorita o mensaje corto en acabado nítido y duradero.",
   },
   {
     name: "Mug Ceramica Rosa",
     tag: "Rosa",
-    image: "images/taza-personalizada-5.jpg",
+    image: "images/mugs/taza-personalizada-5.jpeg",
     description: "Personalización completa con colores vivos y excelente acabado.",
   },
+];
+
+const TERMOS_PERSONALIZADOS = [
   {
-    name: "Mug Termico con Tapa y Base de Silicona",
-    tag: "Silicona • Térmica",
-    image: "images/taza-personalizada-6.jpg",
-    description: "Perfecta para sorprender en cualquier ocasión especial, y conservar la temperatura.",
+    name: "Termo Personalizado 1",
+    tag: "Personalizado",
+    image: "images/termos/termo-personalizado-1.jpeg",
+    description: "Termo personalizable con nombres, frases o diseños especiales para cada ocasión.",
+  },
+  {
+    name: "Termo Personalizado 2",
+    tag: "Personalizado",
+    image: "images/termos/termo-personalizado-2.jpeg",
+    description: "Diseño exclusivo a medida, ideal para regalar y acompañar cada día.",
+  },
+  {
+    name: "Termo Personalizado 3",
+    tag: "Personalizado",
+    image: "images/termos/termo-personalizado-3.jpeg",
+    description: "Acabado personalizado para sorprender con un detalle práctico y elegante.",
   },
 ];
 
@@ -178,6 +193,41 @@ const renderTazasGrid = () => {
   }).join("");
 };
 
+const renderTermosGrid = () => {
+  const grid = document.getElementById("termos-grid");
+  if (!grid) return;
+
+  grid.innerHTML = TERMOS_PERSONALIZADOS.map((termo) => {
+    const msg = encodeURIComponent(`¡Hola Dsy ONLINE STORE! Me interesa el termo: ${termo.name}`);
+    const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
+    const safeTitle = termo.name.replace(/'/g, "\\'");
+
+    return `
+      <article class="taza-card">
+        <div>
+          <div class="taza-img-wrap">
+            <img
+              src="${termo.image}"
+              alt="${termo.name}"
+              onclick="openImageModal('${termo.image}', '${safeTitle}')"
+            />
+          </div>
+          <div class="taza-body">
+            <span class="taza-tag">${termo.tag}</span>
+            <h3>${termo.name}</h3>
+            <p>${termo.description}</p>
+          </div>
+        </div>
+        <div class="taza-footer">
+          <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm btn-full">
+            Consultar por WhatsApp
+          </a>
+        </div>
+      </article>
+    `;
+  }).join("");
+};
+
 const initMenuAndScroll = () => {
   const menuBtn = document.getElementById("mobile-menu-btn");
   const mobileMenu = document.getElementById("mobile-menu");
@@ -254,6 +304,7 @@ const initImageModal = () => {
 
 document.addEventListener("DOMContentLoaded", () => {
   renderTazasGrid();
+  renderTermosGrid();
   initMenuAndScroll();
   initContactLinks();
   initImageModal();

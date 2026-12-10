@@ -10,7 +10,9 @@ Sitio web estático de presentación, catálogo de **Tazas Personalizadas** y co
 
 - **Página principal (`index.html`):** Presentación de la marca, secciones de _Inicio_, _Qué hacemos_, _Nosotros_ y _Contacto_.
 
-- **Apartado de Tazas Personalizadas (`tazas.html`):** Cuadrícula organizada en filas y columnas con las opciones de tazas y botones de consulta directa por WhatsApp.
+- **Apartado de Mugs Personalizados (`mugs.html`):** Cuadrícula organizada en filas y columnas con las opciones de mugs y botones de consulta directa por WhatsApp.
+
+- **Apartado de Termos Personalizados (`termos.html`):** Catálogo independiente con galería ampliable y consulta directa por WhatsApp.
 
 - **Visor de imagen en grande (_Lightbox_):** Al hacer clic sobre la imagen de una taza, se amplía en pantalla con opción de cerrar mediante el botón de cierre, clic fuera de la imagen o la tecla `Esc`.
 
@@ -37,31 +39,25 @@ dsy-store/
 
 ├── index.html          # Página principal de presentación y contacto
 
-├── tazas.html          # Página dedicada a Tazas Personalizadas
+├── mugs.html          # Página dedicada a Tazas Personalizadas
 
 ├── styles.css          # Estilos globales, diseño responsive y visor de imagen
 
 ├── app.js              # Lógica de menú, galería de tazas, visor y WhatsApp
 
+├── termos.html         # Página dedicada a Termos Personalizados
+
 ├── README.md           # Documentación del repositorio en GitHub
 
 └── images/             # Carpeta de recursos gráficos
 
-    ├── logo-dsy.jpg
+    ├── logos/
 
-    ├── caja-sorpresa.jpg
+    ├── mugs/
 
-    ├── taza-colombia-oro.jpg
+    ├── termos/
 
-    ├── taza-personalizada-2.jpg
-
-    ├── taza-personalizada-3.jpg
-
-    ├── taza-personalizada-4.jpg
-
-    ├── taza-personalizada-5.jpg
-
-    └── taza-personalizada-6.jpg
+    └── caja-sorpresa.jpg
 
 ```
 
@@ -77,7 +73,9 @@ Abre `app.js` y verifica las constantes principales al inicio del archivo:
 
 - `CONTACT_EMAIL`: Correo electrónico de contacto de la tienda.
 
-- `TAZAS_PERSONALIZADAS`: Arreglo con los modelos de tazas, etiquetas, rutas de imagen en `images/` y descripciones.
+- `TAZAS_PERSONALIZADAS`: Arreglo con los modelos de mugs, etiquetas, rutas de `images/mugs/` y descripciones.
+
+- `TERMOS_PERSONALIZADOS`: Arreglo con los modelos de termos, etiquetas, rutas de `images/termos/` y descripciones.
 
 ---
 
@@ -85,7 +83,7 @@ Abre `app.js` y verifica las constantes principales al inicio del archivo:
 
 1. Crea un nuevo repositorio en **GitHub** (por ejemplo, `dsy-store`).
 
-2. Coloca todos los archivos (`index.html`, `tazas.html`, `styles.css`, `app.js`, `README.md` y la carpeta `images/`) dentro de la carpeta local del proyecto.
+2. Coloca todos los archivos (`index.html`, `mugs.html`, `styles.css`, `app.js`, `README.md` y la carpeta `images/`) dentro de la carpeta local del proyecto.
 
 3. Sube los archivos al repositorio mediante Git o desde la interfaz web de GitHub.
 

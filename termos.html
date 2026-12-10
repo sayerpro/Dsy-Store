@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <link rel="icon" type="image/png" href="images/logos/icon.png" />
+    <link rel="apple-touch-icon" href="images/logos/icon.png" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Termos Personalizados | Dsy ONLINE STORE</title>
+    <meta name="description" content="Explora nuestros termos personalizados en Dsy ONLINE STORE y consulta por WhatsApp." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="toast-container" aria-live="polite"></div>
+
+    <div class="top-bar">
+      <span class="gold-text">✨ Dsy ONLINE STORE</span>
+      <span class="dot">•</span>
+      <span>Catálogo de Termos Personalizados</span>
+    </div>
+
+    <header id="main-header" class="site-header">
+      <div class="container header-inner">
+        <a href="index.html#inicio" class="brand">
+          <img src="images/logos/logo-dsy.jpg" alt="Logo Dsy ONLINE STORE" class="brand-logo" />
+          <span>
+            <strong class="brand-title text-gold-gradient">Dsy</strong>
+            <small class="brand-sub">ONLINE STORE</small>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navegación principal">
+          <a href="index.html#inicio" class="nav-link menu-item">Inicio</a>
+          <a href="index.html#servicios" class="nav-link menu-item">Qué hacemos</a>
+          <a href="mugs.html" class="nav-link menu-item">Mugs Personalizados</a>
+          <a href="termos.html" class="nav-link menu-item active">Termos Personalizados</a>
+          <a href="index.html#nosotros" class="nav-link menu-item">Nosotros</a>
+          <a href="index.html#contacto" class="nav-link menu-item">Contacto</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="index.html#contacto" class="btn btn-gold btn-sm desktop-cta">
+            <i data-lucide="message-circle" class="icon-sm"></i>
+            <span>Escríbenos</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" class="mobile-toggle" aria-label="Abrir menú" aria-expanded="false">
+            <i data-lucide="menu" id="icon-open" class="icon-md"></i>
+            <i data-lucide="x" id="icon-close" class="icon-md hidden"></i>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="mobile-menu hidden">
+        <nav class="container mobile-nav" aria-label="Navegación móvil">
+          <a href="index.html#inicio" class="nav-link mobile-menu-item">Inicio</a>
+          <a href="index.html#servicios" class="nav-link mobile-menu-item">Qué hacemos</a>
+          <a href="mugs.html" class="nav-link mobile-menu-item">Mugs Personalizados</a>
+          <a href="termos.html" class="nav-link mobile-menu-item active">Termos Personalizados</a>
+          <a href="index.html#nosotros" class="nav-link mobile-menu-item">Nosotros</a>
+          <a href="index.html#contacto" class="nav-link mobile-menu-item">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="tazas-topbar">
+            <a href="index.html" class="btn btn-outline btn-sm">← Volver al inicio</a>
+          </div>
+
+          <div class="section-head">
+            <span class="pill pill-pink">
+              <i data-lucide="cup-soda" class="icon-xs"></i>
+              Colección
+            </span>
+            <h2>Termos <span class="text-gold-gradient italic">Personalizados</span></h2>
+            <p>Haz clic en cualquier imagen para verla en grande. Consulta por WhatsApp tu diseño.</p>
+          </div>
+
+          <div id="termos-grid" class="tazas-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong class="brand-title text-gold-gradient">Dsy</strong>
+          <span class="footer-sub">ONLINE STORE</span>
+        </div>
+        <p>© 2026 Dsy ONLINE STORE • Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <div id="image-modal" class="image-modal hidden" role="dialog" aria-modal="true" aria-label="Vista ampliada">
+      <button type="button" id="image-modal-close" class="image-modal-close" aria-label="Cerrar imagen">
+        <i data-lucide="x" class="icon-md"></i>
+      </button>
+      <div class="image-modal-content">
+        <img id="image-modal-img" src="" alt="" />
+        <p id="image-modal-caption" class="image-modal-caption"></p>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
