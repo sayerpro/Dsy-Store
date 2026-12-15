@@ -414,6 +414,10 @@ img {
   text-align: center;
 }
 
+.collection-divider {
+  margin-top: 64px;
+}
+
 .section-head h2,
 .two-col h2 {
   font-size: 28px;
@@ -518,7 +522,7 @@ img {
   color: #34d399;
 }
 
-/* Apartado Tazas Personalizadas: filas y columnas */
+/* Apartado Mugs Personalizados: filas y columnas */
 .tazas-topbar {
   margin-bottom: 20px;
 }

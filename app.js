@@ -47,15 +47,14 @@ const TAZAS_PERSONALIZADAS = [
     tag: "Navidad • Exclusiva",
     image: "images/mugs/taza-personalizada-6.jpeg",
     description:
-      "☕ ¡LA NAVIDAD SE DISFRUTA MEJOR EN UN MUG ESPECIAL! 🎄✨ 🎁 Sorprende con un detalle lleno de magia y espíritu navideño. ❤️ Mugs edición Navidad, perfectos para regalar o consentirte. 🎄✨ ¡Pide el tuyo y celebra esta época con mucho estilo!",
+      "☕ ¡LA NAVIDAD SE DISFRUTA MEJOR EN UN MUG ESPECIAL! 🎄✨ 🎁 Sorprende con un detalle lleno de magia y espíritu navideño.",
   },
   {
     name: "Mug Edición Navideña",
     category: "navidad",
     tag: "Navidad • Exclusiva",
     image: "images/mugs/taza-personalizada-7.jpeg",
-    description:
-      "☕ ¡LA NAVIDAD SE DISFRUTA MEJOR EN UN MUG ESPECIAL! 🎄✨ 🎁 Sorprende con un detalle lleno de magia y espíritu navideño. ❤️ Mugs edición Navidad, perfectos para regalar o consentirte. 🎄✨ ¡Pide el tuyo y celebra esta época con mucho estilo!",
+    description: "❤️ Mugs edición Navidad, perfectos para regalar o consentirte. 🎄✨ ¡Pide el tuyo y celebra esta época con mucho estilo!",
   },
   {
     name: "Mug Edición Navideña",
@@ -63,7 +62,7 @@ const TAZAS_PERSONALIZADAS = [
     tag: "Navidad • Exclusiva",
     image: "images/mugs/taza-personalizada-8.jpeg",
     description:
-      "☕ ¡LA NAVIDAD SE DISFRUTA MEJOR EN UN MUG ESPECIAL! 🎄✨ 🎁 Sorprende con un detalle lleno de magia y espíritu navideño. ❤️ Mugs edición Navidad, perfectos para regalar o consentirte. 🎄✨ ¡Pide el tuyo y celebra esta época con mucho estilo!",
+      "🎄☕ ¡La magia de la Navidad llega en cada sorbo! 🎅✨ Personaliza tu mug con un diseño único y especial para esta temporada.",
   },
 ];
 

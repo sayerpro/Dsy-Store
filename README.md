@@ -2,7 +2,7 @@
 
 Deisy, De Sayer
 
-Sitio web estático de presentación, catálogo de **Tazas Personalizadas** y contacto directo para **Dsy ONLINE STORE**. Diseñado con una estética elegante en tonos negro profundo, dorado metálico y detalles en rosa neón, con adaptación _responsive_ para dispositivos móviles, tabletas y escritorio.
+Sitio web estático de presentación, catálogo de **Mugs Personalizados** y contacto directo para **Dsy ONLINE STORE**. Diseñado con una estética elegante en tonos negro profundo, dorado metálico y detalles en rosa neón, con adaptación _responsive_ para dispositivos móviles, tabletas y escritorio.
 
 ---
 
@@ -39,7 +39,7 @@ dsy-store/
 
 ├── index.html          # Página principal de presentación y contacto
 
-├── mugs.html          # Página dedicada a Tazas Personalizadas
+├── mugs.html          # Página dedicada a Mugs Personalizados
 
 ├── styles.css          # Estilos globales, diseño responsive y visor de imagen
 
