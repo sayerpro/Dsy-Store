@@ -8,36 +8,42 @@ const CONTACT_EMAIL = "dsyregalos@gmail.com";
 const TAZAS_PERSONALIZADAS = [
   {
     name: "Mug Borde & Oreja Dorada (11 oz)",
+    category: "personalizada",
     tag: "Cerámica • Oro",
     image: "images/mugs/taza-colombia-oro.jpeg",
     description: "Cerámica de alta calidad con borde y asa dorada. Personalizable con escudo, nombre o frase.",
   },
   {
     name: "Mug Personalizada Magica",
+    category: "personalizada",
     tag: "A medida",
     image: "images/mugs/taza-personalizada-2.jpeg",
     description: "Ideal para regalos especiales, cumpleaños o detalles diarios con un toque oculto.",
   },
   {
     name: "Mug Edición Mascotas",
+    category: "personalizada",
     tag: "Mascotas • Exclusiva",
     image: "images/mugs/taza-personalizada-3.jpeg",
     description: "Diseñada para celebrar la vida de tus mascotas, diseño exclusivo.",
   },
   {
     name: "Mug Ceramica con Color",
+    category: "personalizada",
     tag: "Color • Exclusiva",
     image: "images/mugs/taza-personalizada-4.jpeg",
     description: "Agrega tu frase favorita o mensaje corto en acabado nítido y duradero.",
   },
   {
     name: "Mug Ceramica Rosa",
+    category: "personalizada",
     tag: "Rosa",
     image: "images/mugs/taza-personalizada-5.jpeg",
     description: "Personalización completa con colores vivos y excelente acabado.",
   },
   {
     name: "Mug Grinch Navideño",
+    category: "navidad",
     tag: "Navidad • Exclusiva",
     image: "images/mugs/taza-personalizada-6.jpeg",
     description:
@@ -45,6 +51,7 @@ const TAZAS_PERSONALIZADAS = [
   },
   {
     name: "Mug Edición Navideña",
+    category: "navidad",
     tag: "Navidad • Exclusiva",
     image: "images/mugs/taza-personalizada-7.jpeg",
     description:
@@ -52,6 +59,7 @@ const TAZAS_PERSONALIZADAS = [
   },
   {
     name: "Mug Edición Navideña",
+    category: "navidad",
     tag: "Navidad • Exclusiva",
     image: "images/mugs/taza-personalizada-8.jpeg",
     description:
@@ -190,38 +198,47 @@ window.closeImageModal = () => {
 };
 
 const renderTazasGrid = () => {
-  const grid = document.getElementById("tazas-grid");
-  if (!grid) return;
+  const collections = [
+    { category: "navidad", gridId: "tazas-navidad-grid" },
+    { category: "personalizada", gridId: "tazas-grid" },
+  ];
 
-  grid.innerHTML = TAZAS_PERSONALIZADAS.map((taza) => {
-    const msg = encodeURIComponent(`¡Hola Dsy ONLINE STORE! Me interesa el mug: ${taza.name}`);
-    const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
-    const safeTitle = taza.name.replace(/'/g, "\\'");
+  collections.forEach(({ category, gridId }) => {
+    const grid = document.getElementById(gridId);
+    if (!grid) return;
 
-    return `
-      <article class="taza-card">
-        <div>
-          <div class="taza-img-wrap">
-            <img
-              src="${taza.image}"
-              alt="${taza.name}"
-              onclick="openImageModal('${taza.image}', '${safeTitle}')"
-            />
-          </div>
-          <div class="taza-body">
-            <span class="taza-tag">${taza.tag}</span>
-            <h3>${taza.name}</h3>
-            <p>${taza.description}</p>
-          </div>
-        </div>
-        <div class="taza-footer">
-          <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm btn-full">
-            Consultar por WhatsApp
-          </a>
-        </div>
-      </article>
-    `;
-  }).join("");
+    grid.innerHTML = TAZAS_PERSONALIZADAS.filter((taza) => taza.category === category)
+      .map((taza) => {
+        const msg = encodeURIComponent(`¡Hola Dsy ONLINE STORE! Me interesa el mug: ${taza.name}`);
+        const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
+        const safeTitle = taza.name.replace(/'/g, "\\'");
+
+        return `
+          <article class="taza-card">
+            <div>
+              <div class="taza-img-wrap">
+                <img
+                  src="${taza.image}"
+                  alt="${taza.name}"
+                  onclick="openImageModal('${taza.image}', '${safeTitle}')"
+                />
+              </div>
+              <div class="taza-body">
+                <span class="taza-tag">${taza.tag}</span>
+                <h3>${taza.name}</h3>
+                <p>${taza.description}</p>
+              </div>
+            </div>
+            <div class="taza-footer">
+              <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm btn-full">
+                Consultar por WhatsApp
+              </a>
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+  });
 };
 
 const renderTermosGrid = () => {
