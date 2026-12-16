@@ -1,103 +1,129 @@
 # Dsy ONLINE STORE
 
-Deisy, De Sayer
+Sitio web oficial de presentación y catálogo de **Dsy ONLINE STORE**, una tienda enfocada en detalles personalizados, mugs y termos.
 
-Sitio web estático de presentación, catálogo de **Mugs Personalizados** y contacto directo para **Dsy ONLINE STORE**. Diseñado con una estética elegante en tonos negro profundo, dorado metálico y detalles en rosa neón, con adaptación _responsive_ para dispositivos móviles, tabletas y escritorio.
+El proyecto está diseñado con HTML, CSS y JavaScript puros, por lo que no requiere instalación de paquetes ni procesos de compilación.
 
----
+## Vista desplegada
 
-## Características principales
+El sitio está desplegado mediante **GitHub Pages** y disponible en:
 
-- **Página principal (`index.html`):** Presentación de la marca, secciones de _Inicio_, _Qué hacemos_, _Nosotros_ y _Contacto_.
+**[https://dsyregalos.com](https://dsyregalos.com)**
 
-- **Apartado de Mugs Personalizados (`mugs.html`):** Cuadrícula organizada en filas y columnas con las opciones de mugs y botones de consulta directa por WhatsApp.
+También puede consultarse desde la URL generada por GitHub Pages:
 
-- **Apartado de Termos Personalizados (`termos.html`):** Catálogo independiente con galería ampliable y consulta directa por WhatsApp.
+**[https://sayerpro.github.io/Dsy-Store](https://sayerpro.github.io/Dsy-Store)**
 
-- **Visor de imagen en grande (_Lightbox_):** Al hacer clic sobre la imagen de una taza, se amplía en pantalla con opción de cerrar mediante el botón de cierre, clic fuera de la imagen o la tecla `Esc`.
+## Características
 
-- **Contacto directo y rápido:**
-  - Enlace directo a WhatsApp con mensaje prellenado.
+- Página principal con presentación de la marca, servicios, información y contacto.
+- Catálogo de mugs personalizados organizado por colecciones:
+  - Selección Colombia.
+  - Mug mágico personalizado.
+  - Mascotas.
+  - Diseños personalizados.
+  - Edición navideña.
+  - Grinch navideño.
+- Catálogo de termos personalizados organizado por categorías:
+  - Mascotas.
+  - Deportes.
+  - Colegio.
+  - Bicolor personalizado.
+- Visor ampliado (_lightbox_) para las imágenes de los productos.
+- Navegación adaptable para escritorio, tabletas y dispositivos móviles.
+- Consulta directa por WhatsApp con mensajes prellenados.
+- Formulario de consulta que genera un mensaje personalizado para WhatsApp.
+- Carga opcional de una imagen JPG, PNG o WebP desde PC o celular.
+- Botón para copiar el correo electrónico y enlace directo a Instagram.
+- Iconos de Lucide, tipografías de Google Fonts y diseño en tonos negros, dorados y rosas.
 
-  - Botón para copiar el correo electrónico con notificación flotante (_toast_).
+## Páginas del proyecto
 
-  - Enlace a Instagram.
+| Archivo                      | Contenido                                                                        |
+| ---------------------------- | -------------------------------------------------------------------------------- |
+| [`index.html`](index.html)   | Página principal, presentación de la tienda y canales de contacto.               |
+| [`mugs.html`](mugs.html)     | Catálogo completo de mugs personalizados.                                        |
+| [`termos.html`](termos.html) | Catálogo completo de termos personalizados.                                      |
+| [`styles.css`](styles.css)   | Estilos generales, componentes, diseño responsive y lightbox.                    |
+| [`app.js`](app.js)           | Datos de los catálogos, renderizado, menú móvil, formulario y visor de imágenes. |
+| [`CNAME`](CNAME)             | Dominio personalizado utilizado por GitHub Pages.                                |
 
-  - Formulario que arma un mensaje personalizado y abre WhatsApp listo para enviar.
-
-- **Navegación _responsive_:** Menú horizontal en pantallas amplias y menú desplegable en dispositivos móviles.
-
----
-
-## Estructura de carpetas y archivos
-
-Organiza el proyecto en una carpeta principal con la siguiente estructura:
+## Estructura
 
 ```text
-
-dsy-store/
-
-├── index.html          # Página principal de presentación y contacto
-
-├── mugs.html          # Página dedicada a Mugs Personalizados
-
-├── styles.css          # Estilos globales, diseño responsive y visor de imagen
-
-├── app.js              # Lógica de menú, galería de tazas, visor y WhatsApp
-
-├── termos.html         # Página dedicada a Termos Personalizados
-
-├── README.md           # Documentación del repositorio en GitHub
-
-└── images/             # Carpeta de recursos gráficos
-
+Dsy-Store/
+├── index.html
+├── mugs.html
+├── termos.html
+├── styles.css
+├── app.js
+├── CNAME
+├── README.md
+└── images/
     ├── logos/
-
     ├── mugs/
-
+    │   ├── edicion-navidad/
+    │   ├── grinch-navideno/
+    │   ├── magico-personalizado/
+    │   ├── mascotas/
+    │   ├── personalizados/
+    │   └── seleccion-colombia/
     ├── termos/
-
+    │   ├── bicolor-personalizado/
+    │   ├── colegio/
+    │   ├── deportes/
+    │   └── mascotas/
     └── caja-sorpresa.jpg
-
 ```
 
-> **Nota:** Si descargas este archivo como `README.md.txt`, renómbralo a `README.md` en la raíz de tu repositorio para que GitHub lo muestre automáticamente en la portada del proyecto.
+## Datos de contacto y catálogos
 
----
+La configuración principal se encuentra al inicio de [`app.js`](app.js):
 
-## Configuración antes de publicar
+- `WHATSAPP_NUMBER`: Número internacional utilizado en los enlaces de WhatsApp.
+- `CONTACT_EMAIL`: Correo electrónico mostrado y copiado desde el sitio.
+- `TAZAS_PERSONALIZADAS`: Colección y datos de los mugs.
+- `TERMOS_PERSONALIZADOS`: Colección y datos de los termos.
 
-Abre `app.js` y verifica las constantes principales al inicio del archivo:
+Las imágenes de cada producto deben conservarse dentro de las rutas utilizadas por estos arreglos.
 
-- `WHATSAPP_NUMBER`: Número de WhatsApp en formato internacional sin signos `+` ni espacios (ejemplo: `"573232653744"`).
+## Ejecutar localmente
 
-- `CONTACT_EMAIL`: Correo electrónico de contacto de la tienda.
+No se requiere un gestor de paquetes. Puedes abrir `index.html` directamente en el navegador o iniciar un servidor local, por ejemplo:
 
-- `TAZAS_PERSONALIZADAS`: Arreglo con los modelos de mugs, etiquetas, rutas de `images/mugs/` y descripciones.
+```powershell
+python -m http.server 8000
+```
 
-- `TERMOS_PERSONALIZADOS`: Arreglo con los modelos de termos, etiquetas, rutas de `images/termos/` y descripciones.
+Luego visita:
 
----
+```text
+http://localhost:8000
+```
 
-## Cómo subir y publicar en GitHub
+## Publicación en GitHub Pages
 
-1. Crea un nuevo repositorio en **GitHub** (por ejemplo, `dsy-store`).
+El despliegue utiliza el dominio personalizado definido en el archivo `CNAME`.
 
-2. Coloca todos los archivos (`index.html`, `mugs.html`, `styles.css`, `app.js`, `README.md` y la carpeta `images/`) dentro de la carpeta local del proyecto.
+Para publicar cambios:
 
-3. Sube los archivos al repositorio mediante Git o desde la interfaz web de GitHub.
+1. Confirma los cambios en la rama principal.
+2. Envía la rama a GitHub.
+3. En el repositorio, abre **Settings → Pages**.
+4. Configura la fuente en **Deploy from a branch**.
+5. Selecciona la rama principal y la carpeta `/ (root)`.
+6. Mantén el archivo `CNAME` en la raíz para conservar el dominio personalizado.
 
-4. Para publicarlo en línea gratis con **GitHub Pages**:
-   - Entra a **Settings** → **Pages** en tu repositorio.
+## Tecnologías utilizadas
 
-   - En **Branch**, selecciona `main` (o `master`) y la carpeta `/ (root)`.
+- HTML5
+- CSS3
+- JavaScript
+- Google Fonts
+- Lucide Icons
+- GitHub Pages
 
-   - Guarda los cambios y espera unos minutos hasta que se genere la URL pública.
+## Referencias
 
----
-
-## Información del proyecto
-
-- **Marca:** Dsy ONLINE STORE
-
-- **Tipo de proyecto:** Sitio web estático (HTML5, CSS3 y JavaScript puro)
+- **Autor:** [TheSrSmith] ♥
+- **Última fecha de actualización:** 16 de diciembre de 2026
