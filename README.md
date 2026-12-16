@@ -33,7 +33,6 @@ También puede consultarse desde la URL generada por GitHub Pages:
 - Navegación adaptable para escritorio, tabletas y dispositivos móviles.
 - Consulta directa por WhatsApp con mensajes prellenados.
 - Formulario de consulta que genera un mensaje personalizado para WhatsApp.
-- Carga opcional de una imagen JPG, PNG o WebP desde PC o celular.
 - Botón para copiar el correo electrónico y enlace directo a Instagram.
 - Iconos de Lucide, tipografías de Google Fonts y diseño en tonos negros, dorados y rosas.
 
